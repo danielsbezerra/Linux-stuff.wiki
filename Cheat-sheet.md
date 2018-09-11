@@ -9,7 +9,11 @@ alias cls="clear"
 $ cat /etc/os-release
 
 ## mount.cifs
-sudo mount.cifs //gtidbezerra/e$/Bancos /gtidbezerra-drv-e -o user=dbezerra
+sudo apt-get install smbclient
+
+sudo apt-get install cifs-utils
+
+sudo mount.cifs //<ip>/<compartilhamento-windows> /mnt/<nome> -o user=dbezerra
 
 ## find
 $ find ~ -name 'file-name'
