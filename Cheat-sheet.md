@@ -24,7 +24,7 @@ sudo apt-get install smbclient
 
 sudo apt-get install cifs-utils
 
-sudo mount.cifs //<ip>/<compartilhamento-windows> /mnt/<nome> -o user=dbezerra
+sudo mount.cifs //<server>/<compartilhamento-windows> /mnt/<nome> -o user=dbezerra
 
 ## find
 $ find ~ -name 'file-name'
