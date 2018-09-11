@@ -1,5 +1,16 @@
 # Dicas Linux
 
+## How to change root password in Ubuntu
+sudo -i
+passwd
+
+OR set a password for root user in a single go:
+
+sudo passwd root
+
+Test it your root password by typing the following command:
+su -
+
 ## Editar o ~/.bashrc para adicionar aliases
 alias ls="ls -lhap --block-size=M"
 
