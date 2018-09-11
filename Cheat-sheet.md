@@ -1,4 +1,4 @@
-# Dicas Linux
+# Linux Tips
 
 ## How to change root password in Ubuntu
 sudo -i
@@ -16,7 +16,7 @@ alias ls="ls -lhap --block-size=M"
 
 alias cls="clear"
 
-## Distribuição e versão
+## Distribution and version
 $ cat /etc/os-release
 
 ## mount.cifs
