@@ -19,3 +19,8 @@ $ traceroute <ip>
 Netstat (Network Statistic) command display connection info, routing table information etc. To displays routing table information use option as -r.
 
 $ netstat -r
+
+## DIG
+Dig (domain information groper) query DNS related information like A Record, CNAME, MX Record etc. This command mainly use to troubleshoot DNS related query.
+
+dig www.uol.com.br
