@@ -32,10 +32,12 @@ $ find ~ -name 'file-name'
 # PATH
 $ export PATH=$PATH:<added_path>
 
+# Install ifconfig, netroute etc. 
+$ apt-get install net-tools
 
 # APT-CACHE – 5 Useful Basic Commands
 ## List all available packages
-$ apt-cache pkgnames
+$ apt-cache <package-name>
 
 ## Find out package name and description of software
 $ apt-cache search <package-name>
