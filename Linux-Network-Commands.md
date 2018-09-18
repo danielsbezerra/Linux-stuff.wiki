@@ -10,6 +10,10 @@ $ ifup eth0
 ## Disable eth0
 $ ifdown eth0
 
+## HOSTNAME
+Hostname is to identify in a network. Execute hostname command to see the hostname of your box. You can set hostname permanently in /etc/sysconfig/network (requires reboot).
+$ hostname
+
 ## Traceroute
 Traceroute is a network troubleshooting utility which shows number of hops taken to reach destination also determine packets traveling path.
 
