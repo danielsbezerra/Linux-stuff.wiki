@@ -24,3 +24,8 @@ $ netstat -r
 Dig (domain information groper) query DNS related information like A Record, CNAME, MX Record etc. This command mainly use to troubleshoot DNS related query.
 
 $ dig www.uol.com.br
+
+## NSLOOKUP
+Nslookup command also use to find out DNS related query. 
+
+$ nslookup www.uol.com.br
