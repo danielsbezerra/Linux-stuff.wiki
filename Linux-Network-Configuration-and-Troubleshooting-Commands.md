@@ -10,7 +10,12 @@ $ ifup eth0
 ## Disable eth0
 $ ifdown eth0
 
-## Tracerout
+## Traceroute
 Traceroute is a network troubleshooting utility which shows number of hops taken to reach destination also determine packets traveling path.
 
 $ traceroute <ip>
+
+## Netstat
+Netstat (Network Statistic) command display connection info, routing table information etc. To displays routing table information use option as -r.
+
+$ netstat -r
