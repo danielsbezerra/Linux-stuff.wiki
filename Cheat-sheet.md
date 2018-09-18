@@ -31,3 +31,23 @@ $ find ~ -name 'file-name'
 
 # PATH
 $ export PATH=$PATH:<added_path>
+
+
+# APT-CACHE – 5 Useful Basic Commands
+## List all available packages
+$ apt-cache pkgnames
+
+## Find out package name and description of software
+$ apt-cache search <package-name>
+E.g.: $ apt-cache search vsftpd
+
+## Check package information
+$ apt-cache show <package-name>
+E.g.: $ apt-cache show netcat
+
+## Check dependencies for specific package
+$ apt-cache showpkg <package-name>
+E.g.: $ apt-cache showpkg vsftpd
+
+## Check statistics of cache
+$ apt-cache stats
