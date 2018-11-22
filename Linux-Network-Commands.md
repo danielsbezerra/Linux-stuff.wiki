@@ -35,7 +35,7 @@ Nslookup command also use to find out DNS related query.
 $ nslookup www.uol.com.br
 
 ## ROUTE Command
-route command also shows and manipulate ip routing table. To see default routing table in Linux, type the following command.
+Route command also shows and manipulate ip routing table. To see default routing table in Linux, type the following command.
 ### Adding default Gateway
 $ route add default gw 192.168.0.1
 
