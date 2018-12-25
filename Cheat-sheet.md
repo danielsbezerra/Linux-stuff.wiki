@@ -29,6 +29,9 @@ sudo mount.cifs //<server>/<compartilhamento-windows> /mnt/<nome> -o user=dbezer
 ## find
 $ find ~ -name 'file-name'
 
+## which
+$ which httpd
+
 # PATH
 $ export PATH=$PATH:<added_path>
 
