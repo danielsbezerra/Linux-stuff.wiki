@@ -11,7 +11,7 @@ sudo passwd root
 Test it your root password by typing the following command:
 su -
 
-## Editar o ~/.bashrc para adicionar aliases
+## Add aliases in ~/.bashrc 
 alias ls="ls -lhap --block-size=M"
 
 alias cls="clear"
